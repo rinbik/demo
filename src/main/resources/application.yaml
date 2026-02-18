@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: demo
+  liquibase:
+    enabled: true
+    change-log: classpath:liquibase/db.changelog-master.xml
+  datasource:
+    url: jdbc:postgresql://localhost:5438/local_db
+    username: postgres
+    password: postgres
+
